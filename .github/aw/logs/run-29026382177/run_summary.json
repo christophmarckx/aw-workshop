@@ -1,0 +1,75 @@
+{
+  "cli_version": "v0.81.6",
+  "run_id": 29026382177,
+  "processed_at": "2026-07-09T16:41:17.640171+02:00",
+  "run": {
+    "databaseId": 29026382177,
+    "number": 1,
+    "url": "https://github.com/christophmarckx/aw-workshop/actions/runs/29026382177",
+    "status": "in_progress",
+    "conclusion": "",
+    "workflowName": "Daily Digest",
+    "workflowPath": ".github/workflows/daily-digest.lock.yml",
+    "createdAt": "2026-07-09T14:41:07Z",
+    "startedAt": "2026-07-09T14:41:07Z",
+    "updatedAt": "2026-07-09T14:41:13Z",
+    "event": "workflow_dispatch",
+    "headBranch": "main",
+    "headSha": "b44ced72872bc4b7ac54566c7a64be305aa70e62",
+    "displayTitle": "Daily Digest",
+    "Duration": 6000000000,
+    "ActionMinutes": 0,
+    "TokenUsage": 0,
+    "Turns": 0,
+    "ErrorCount": 0,
+    "WarningCount": 0,
+    "MissingToolCount": 0,
+    "MissingDataCount": 0,
+    "NoopCount": 0,
+    "SafeItemsCount": 0,
+    "EffectiveTokens": 0,
+    "AvgTimeBetweenTurns": 0,
+    "LogsPath": "/Users/christoph/Development/aw-workshop/.github/aw/logs/run-29026382177"
+  },
+  "metrics": {
+    "TokenUsage": 0,
+    "EstimatedCost": 0,
+    "Turns": 0,
+    "ToolCalls": null,
+    "ToolSequences": null,
+    "AvgTimeBetweenTurns": 0,
+    "MaxTimeBetweenTurns": 0,
+    "MedianTimeBetweenTurns": 0,
+    "StdDevTimeBetweenTurns": 0
+  },
+  "task_domain": {
+    "name": "code_fix",
+    "label": "Code Fix",
+    "reason": "The workflow appears oriented toward code changes or pull request review."
+  },
+  "behavior_fingerprint": {
+    "execution_style": "directed",
+    "tool_breadth": "narrow",
+    "actuation_style": "read_only",
+    "resource_profile": "lean",
+    "dispatch_mode": "standalone",
+    "agentic_fraction": 0
+  },
+  "access_analysis": null,
+  "firewall_analysis": null,
+  "redacted_domains_analysis": null,
+  "missing_tools": null,
+  "missing_data": null,
+  "noops": null,
+  "mcp_failures": null,
+  "artifacts_list": null,
+  "job_details": [
+    {
+      "name": "activation",
+      "status": "in_progress",
+      "conclusion": "",
+      "started_at": "2026-07-09T14:41:13Z",
+      "Duration": 0
+    }
+  ]
+}

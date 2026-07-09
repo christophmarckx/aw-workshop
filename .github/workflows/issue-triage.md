@@ -1,6 +1,7 @@
 ---
 emoji: 🏷️
 description: Triage new issues by classification and reaction
+engine: claude
 on:
   issues:
     types: [opened]

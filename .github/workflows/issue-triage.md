@@ -5,6 +5,7 @@ engine: claude
 on:
   issues:
     types: [opened]
+  workflow_dispatch:
 
 permissions:
   contents: read
